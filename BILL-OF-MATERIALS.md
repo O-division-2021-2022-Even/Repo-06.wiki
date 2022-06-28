@@ -27,5 +27,7 @@
 |25|wire cutters|--|--|1|--|
 |26|toggle switch on off|--|--|1|
 |27|capacitor|--|10mF|1|--|
-
+|28|potentiometer|--|--|1|--|
+|29|battery|--|9v|1|--|
+|30|nut and bolts|--|2mm|--|--|
 
