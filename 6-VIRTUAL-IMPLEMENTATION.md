@@ -34,7 +34,12 @@ FLOWCHART
 ![stand 2](https://user-images.githubusercontent.com/105229298/176085954-2ea15bc1-6491-44c4-986d-88f18f3aebb3.jpg)
 ## Stand 1
 ![stand 11](https://user-images.githubusercontent.com/105229298/176086173-0b352336-7bc1-489e-80ea-2a2a141d1a61.jpg)
-
+## Stepper motor holder
+![srepper](https://user-images.githubusercontent.com/105229298/176093728-7d661612-e01e-4cca-8e98-12dee651fc04.jpg)
+## Servo motor slider
+![servo holder](https://user-images.githubusercontent.com/105229298/176094258-377c43f5-63b3-40b8-8926-3c6ea85bee0b.jpg)
+## Servo motor holder
+![servo box](https://user-images.githubusercontent.com/105229298/176094564-a87bfe95-b3b9-41e6-8585-5d27a3f3bdeb.jpg)
 ## Casing
 ![usless machine](https://user-images.githubusercontent.com/105229298/176087275-c6f2858f-7e64-428a-bfa1-cb2120f50b6c.jpg)
 
