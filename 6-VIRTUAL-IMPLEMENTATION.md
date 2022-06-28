@@ -36,5 +36,9 @@ FLOWCHART
 ## Stand 1
 ![stand 11](https://user-images.githubusercontent.com/105229298/176086173-0b352336-7bc1-489e-80ea-2a2a141d1a61.jpg)
 
+## Integrated Model
+![usless machine](https://user-images.githubusercontent.com/105229298/176086742-88366461-f279-45de-bc58-9f24c5dbd898.jpg)
+
+
 
 
