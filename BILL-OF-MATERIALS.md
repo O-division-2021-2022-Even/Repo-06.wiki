@@ -8,7 +8,7 @@
 |06|female-female jumper wires|--|--|30|--|
 |07|male pin headers|--|--|25|--|
 |08|belt and pulley set|--|--|1|arm stand movement|
-|09|idler pulley|--|--|1|--|
+|09|idler pulley|--|--|2|--|
 |10|resistor|--|10k|1|--|
 |11|dc power supply|--|12v|1|--|
 |12|dc converter|--|12v to 5v|1|--|
