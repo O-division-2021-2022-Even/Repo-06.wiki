@@ -10,9 +10,11 @@ INDICATION
 
 # 6.2 Flow chart
 
+
 INDICATION 
 
 ![MOTION 2](https://user-images.githubusercontent.com/105223975/176067942-1f964cad-6424-483b-b39b-e3c9e3d84360.jpg)
+
 
 
 
@@ -23,7 +25,8 @@ MOTION
 
 FLOWCHART 
 
-![FLOWCHART](https://user-images.githubusercontent.com/105223975/176068187-f70f911a-727a-4d8d-9588-dfaf51c584cf.jpg)
+![FC](https://user-images.githubusercontent.com/105223975/176096381-3c960df5-e36a-425a-a432-06300fdc67c9.jpg)
+
 
 # 6.3 3D MODELING
 ##  Arm
