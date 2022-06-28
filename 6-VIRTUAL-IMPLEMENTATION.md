@@ -26,5 +26,5 @@ FLOWCHART
 ![FLOWCHART](https://user-images.githubusercontent.com/105223975/176068187-f70f911a-727a-4d8d-9588-dfaf51c584cf.jpg)
 
 #6.3 3D MODELING
-![push button](https://user-images.githubusercontent.com/105229298/176084349-0ea9d066-3df9-4edc-9b39-d934f770944f.jpg)
+
 
