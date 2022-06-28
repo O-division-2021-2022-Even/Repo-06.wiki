@@ -1,5 +1,6 @@
 # 6.1 Circuit diagram
 SERVO MOTOR(MOTION)
+![Bodacious Elzing-Leelo](https://user-images.githubusercontent.com/105197184/176095558-d0dbfa64-373e-41f5-8e21-34b20e298072.png)
 
 STEPPER MOTOR(MOTION)
 ![Fantastic Fulffy (1)](https://user-images.githubusercontent.com/105223975/176059407-10f96402-7edb-4b8d-b116-424b37325cdc.png)
