@@ -26,5 +26,6 @@
 |24|lcd|--|--|1|to display timer|
 |25|wire cutters|--|--|1|--|
 |26|toggle switch on off|--|--|1|
+|27|capacitor|--|10mF|1|--|
 
 
