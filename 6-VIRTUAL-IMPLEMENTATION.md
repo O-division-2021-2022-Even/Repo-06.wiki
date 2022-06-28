@@ -7,6 +7,11 @@ STEPPER MOTOR(MOTION)
 
 INDICATION
 ![Grand Bruticus-Duup](https://user-images.githubusercontent.com/105223975/176059676-6e74c557-db0d-4d9f-94bb-abb64ac726d1.png)
+circuit diagram
+![Exquisite Blorr-Elzing (1)](https://user-images.githubusercontent.com/105197184/176099339-e3156121-866b-4625-8c25-4d71faa43ea3.png)
+
+
+
 
 # 6.2 Flow chart
 
@@ -14,6 +19,7 @@ INDICATION
 INDICATION 
 
 ![MOTION 2](https://user-images.githubusercontent.com/105223975/176067942-1f964cad-6424-483b-b39b-e3c9e3d84360.jpg)
+
 
 
 
