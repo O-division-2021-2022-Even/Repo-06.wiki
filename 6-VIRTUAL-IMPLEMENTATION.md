@@ -28,6 +28,13 @@ FLOWCHART
 # 6.3 3D MODELING
 ##  Arm
 ![push button2](https://user-images.githubusercontent.com/105229298/176084686-4c3cb77f-171c-40e6-a00e-6ab4d8ce481d.jpg)
+## Pulleys
+![pulleys](https://user-images.githubusercontent.com/105229298/176085848-d75167ff-74aa-4e21-a2a5-82f8ad167131.jpg)
+
+## STAND 2
+![stand 2](https://user-images.githubusercontent.com/105229298/176085954-2ea15bc1-6491-44c4-986d-88f18f3aebb3.jpg)
+## Stand 1
+![stand 11](https://user-images.githubusercontent.com/105229298/176086173-0b352336-7bc1-489e-80ea-2a2a141d1a61.jpg)
 
 
 
