@@ -17,11 +17,14 @@ INDICATION
 
 
 
-
-MOTION 
+MOTION
 
 ![MOTION FLOW CHART (1)](https://user-images.githubusercontent.com/105223975/176068110-007afbea-3e0e-46f3-aeab-554ea97962fa.jpg)
  
+
+SENSING
+
+![SENSING](https://user-images.githubusercontent.com/105223975/176096994-4e47e2f9-b221-4861-84ca-536137591706.jpg)
 
 FLOWCHART 
 
