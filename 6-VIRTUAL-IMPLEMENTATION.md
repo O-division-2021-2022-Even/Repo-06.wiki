@@ -1,4 +1,4 @@
-# 6.1 Circuit diagram
+# 6.1 CIRCUIT DIAGRAM
 SERVO MOTOR(MOTION)
 ![Bodacious Elzing-Leelo](https://user-images.githubusercontent.com/105197184/176095558-d0dbfa64-373e-41f5-8e21-34b20e298072.png)
 
@@ -13,7 +13,7 @@ circuit diagram
 
 
 
-# 6.2 Flow chart
+# 6.2 FLOW CHART
 
 
 INDICATION 
@@ -38,24 +38,24 @@ FLOWCHART
 
 
 # 6.3 3D MODELING
-##  Arm
-![push button2](https://user-images.githubusercontent.com/105229298/176084686-4c3cb77f-171c-40e6-a00e-6ab4d8ce481d.jpg)
-## Pulleys
-![pulleys](https://user-images.githubusercontent.com/105229298/176085848-d75167ff-74aa-4e21-a2a5-82f8ad167131.jpg)
-
-## Stand 2
-![stand 2](https://user-images.githubusercontent.com/105229298/176085954-2ea15bc1-6491-44c4-986d-88f18f3aebb3.jpg)
-## Stand 1
-![stand 11](https://user-images.githubusercontent.com/105229298/176086173-0b352336-7bc1-489e-80ea-2a2a141d1a61.jpg)
-## Stepper motor holder
-![srepper](https://user-images.githubusercontent.com/105229298/176093728-7d661612-e01e-4cca-8e98-12dee651fc04.jpg)
-## Servo motor slider
-![servo holder](https://user-images.githubusercontent.com/105229298/176094258-377c43f5-63b3-40b8-8926-3c6ea85bee0b.jpg)
-## Servo motor holder
-![servo box](https://user-images.githubusercontent.com/105229298/176094564-a87bfe95-b3b9-41e6-8585-5d27a3f3bdeb.jpg)
-## Casing
-![usless machine](https://user-images.githubusercontent.com/105229298/176087275-c6f2858f-7e64-428a-bfa1-cb2120f50b6c.jpg)
-
-
+## ARM
+![Screenshot (12)](https://user-images.githubusercontent.com/105229298/176993018-73c8d3a2-6e59-431a-903a-d9840321d59d.png)
+## PULLEYS
+![Screenshot (10)](https://user-images.githubusercontent.com/105229298/176992967-9ae8a7cd-9423-46a6-bb77-36c69a12e7c8.png)
+## STAND
+![Screenshot (11)](https://user-images.githubusercontent.com/105229298/176992906-a83d17ae-d9ce-4032-b615-4711afeb81b5.png)
+## PULLEY STAND
+![Screenshot (8)](https://user-images.githubusercontent.com/105229298/176992853-f3e60dca-806c-4b05-8250-85062b9a3c88.png)
+![Screenshot (9)](https://user-images.githubusercontent.com/105229298/176992875-4893eeb9-fdba-4d84-a5c8-7f3d18fd817b.png)
+## STEPPER BOX
+![Screenshot (7)](https://user-images.githubusercontent.com/105229298/176992730-5bdac727-672d-46ba-a772-fc5b501f429f.png)
+## SERVO MOTOR SLIDER
+![Screenshot (6)](https://user-images.githubusercontent.com/105229298/176992669-77bd387f-d82a-4329-a304-d04e3d3f26f9.png)
+## SERVO MOTOR HOLDER
+![Screenshot (2)](https://user-images.githubusercontent.com/105229298/176992331-61452bfd-c2b0-476d-825d-09559ccd4c59.png)
+## CASING
+![Screenshot (5)](https://user-images.githubusercontent.com/105229298/176992535-9d2cddd5-ea42-4fac-9c21-aa464dac5ee6.png)
+## MOTION UNIT
+![Screenshot (4)](https://user-images.githubusercontent.com/105229298/176992466-6a1a2e65-4c00-4520-97bc-fcea717bbe7f.png)
 
 
